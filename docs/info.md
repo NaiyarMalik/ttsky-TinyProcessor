@@ -25,7 +25,7 @@ RTL design -> Verification -> synthesis -> place-and-route -> physical implement
 
 - UART-controlled instruction interface
 
-- 8x8 bit register file
+- 16x8 bit register file
 
 - Arithmetic Logic Unit (ALU):
   - Addition
